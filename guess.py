@@ -28,7 +28,7 @@ def pick():
                   print("The guess is too low")
                 if guess!=number:
                     print("Try again!")
-                if guess>100 or guess<1:
+             if guess>100 or guess<1:
                     print("The guess isnt in the number range.")
                     time.sleep(.25)
                     print("Please enter number within range.")
